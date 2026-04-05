@@ -1,12 +1,8 @@
-web app for tuners
 elaborate each borough
 	ecology
-random encounter table
-	slime (underdark)
-	cloaker (underdark)
-	elementals
-	hezrou
-	phase spider
-	roper
-	stone giant
+	desires?
+	(list)
+		dolphins
+		dwarves
+		duergar, druid, drows, naga, dragon
 cultist borough
