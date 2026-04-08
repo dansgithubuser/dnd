@@ -1,8 +1,24 @@
 elaborate each borough
 	ecology
+		beholder: cave is like gums & glass teeth
+			beholder rays have random forms:
+				light, dark, fire
+				wind
+				blood, tar, grease
+				dust, hail, spikes, web
 	desires?
 	(list)
 		dolphins
 		dwarves
 		duergar, druid, drows, naga, dragon
 cultist borough
+treasures
+	potion of nuke
+	arrow of ungod
+		for 6s, a god hit with the arrow has 1k hp
+		the god is deconcepted if hp reduced to 0
+	rope
+		indestructible
+		attaches at either end on command
+		spell slot to change length
+	weld cantrip
