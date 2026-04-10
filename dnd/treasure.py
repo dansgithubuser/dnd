@@ -551,7 +551,7 @@ def magic_item_table_b():
     elif p <= 79: return 'dust of sneezing and choking'
     elif p <= 81: return 'elemental gem'
     elif p <= 83: return 'philter of love'
-    elif p <= 84: return 'alchemy jub'
+    elif p <= 84: return 'alchemy jug'
     elif p <= 85: return 'cap of water breathing'
     elif p <= 86: return 'cloak of the manta ray'
     elif p <= 87: return 'driftglobe'

@@ -1,0 +1,38 @@
+at will:
+	potion of nuke
+	arrow of ungod
+		for 6s, a god hit with the arrow has 1k hp
+		the god is deconcepted if hp reduced to 0
+	wizard's rope
+		indestructible
+		attaches at either end on command
+		spell slot to change length
+	weld cantrip
+
+
+treant hoard:
+	greater potion of healing
+	goggles of night
+
+drider hoard:
+	9 100 gp gems
+	3500 gp
+	dust of disappearance
+	+1 arrow
+
+spirit naga hoard:
+	4100 gp
+	potion of fire breath
+	alchemy jug
+	12 50 gp gem
+
+beholder hoard:
+	28000 gp
+	potion of invulnerability
+	+2 arrow
+	potion of stone giant strength
+
+white dragon hoard:
+	10 1k gp gem
+	29k gp
+	+3 chainmail
