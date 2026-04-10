@@ -1,14 +1,1 @@
-elaborate each borough
-	ecology
-		beholder: cave is like gums & glass teeth
-			beholder rays have random forms:
-				light, dark, fire
-				wind
-				blood, tar, grease
-				dust, hail, spikes, web
-	desires?
-	(list)
-		dolphins
-		dwarves
-		duergar, druid, drows, naga, dragon
 cultist borough
