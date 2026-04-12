@@ -1,0 +1,66 @@
+planet is named Agerfa
+
+effy loses power
+doesn't say shit
+
+4 owlbears attack ship
+	effy: "i don't feel so good"
+	initiative:
+		erenn 15
+		effy 10
+		geff 8
+		owlbears 4
+		egg 1
+
+	effy hides
+	erenn
+		turns into giant eagle
+		attacks owlbear 1
+			12 dmg (47 remaining)
+	geff
+		attacks owlbear 2
+			12 dmg (47 remaining)
+			uses reaction to run away
+	owlbears attack
+	egg
+		attacks owlbear 3
+			17 dmg (42 remaining)
+
+	effy is hungry and in a barrel
+	erenn
+		attacks owlbear 3
+			16 dmg (26 remaining)
+			wolf: 9 dmg (17 remaining) knocked prone
+	geff
+		wis saves against some spekk
+		guardian attacks owblear 2: 11 dmg (36 remaining)
+	owlbears attack, only hit erenn, he turns back to human
+	egg
+		thunderwave level 3
+			owblear 1: 12 dmg (35 rem)
+			owlbear 2: 24 dmg (23 rem)
+			owlbear 3: 12 dmg (14 rem)
+			owlbear 4: 24 dmg (35 rem)
+		attacks owlbear 1, 13 dmg (22 rem)
+		action surge, 8 dmg to owlbear 1 (16 rem)
+
+	effy is quiet
+	erenn conjures woodland beings (5.5e?)
+		owlbear 4 save
+		owlbear 1: 11 dmg (5 rem)
+		owlbear 2: 11 dmg (13 rem)
+		owlbear 3: 11 dmg (1 rem)
+		owlbear 4: 5 dmg (30 rem)
+	geff casts shatter on owlbear 1-3
+		all save, 6 dmg
+		owlbear 1 is dead
+		owlbear 2 (7 rem)
+		owlbear 3 is dead
+		owblear 4: (24 rem)
+
+	summarily kill the other 2
+
+effy's deity IS her family tree
+effy buries an effigy to connect the area with her magic power
+
+they search the mountains for landmarks, find dwarf settlement
